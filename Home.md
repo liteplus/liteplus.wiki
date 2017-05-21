@@ -1,3 +1,3 @@
 Welcome to the liteplus wiki!
 
-- <a>How to build coin for windows</a>
+- <a href="https://google.com">How to build coin for windows</a>
